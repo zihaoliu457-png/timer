@@ -1,0 +1,14 @@
+{
+  "hotkeys": {
+    "toggle": "ctrl+shift+w",
+    "reset": "ctrl+shift+r",
+    "lock": "ctrl+alt+q"
+  },
+  "color": "#ff0000",
+  "format": "MM:SS",
+  "fontsize": 60,
+  "btnsize": 0,
+  "layout": "horizontal",
+  "show_btns": true,
+  "hotkey_hide": "ctrl+alt+h"
+}
